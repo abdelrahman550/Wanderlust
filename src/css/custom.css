@@ -1,0 +1,452 @@
+.option-flag {
+    width: 24px;
+    height: 18px;
+    border-radius: 2px;
+    margin-right: 10px;
+}
+
+.select-menu {
+    max-width: 375px;
+    position: relative;
+    border-radius: 2px;
+}
+
+.select-menu .select-btn {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 48px;
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    padding: 12px 16px;
+    color: #9BA6B8;
+    font-size: 14px;
+    border: 1px solid #d3d3d5;
+    cursor: pointer;
+    transition: all 0.15s ease-out;
+}
+
+.select-menu .select-btn:hover {
+    border-color: #9BA6B8;
+}
+
+.select-menu .options {
+    position: relative;
+    background-color: #FFF;
+    display: none;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    transform: translateY(100%);
+    border: 2px solid #073A6E;
+    border-top: 0;
+    height: 350px;
+    overflow-y: scroll;
+}
+
+.options .country-option {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 46px;
+    cursor: pointer;
+    background-color: #FFF;
+    transition: all 0.15s ease-out;
+    padding: 12px 16px;
+}
+
+.flag-name-part {
+    display: flex;
+    align-items: center;
+}
+
+.options .country-option:hover {
+    background-color: #F8FAFC;
+}
+
+.option-code-part {
+    display: flex;
+    align-items: center;
+    color: #94A3B8;
+    padding-right: 4px;
+}
+
+.value-after-selection {
+    display: flex;
+    align-items: center;
+    color: #000;
+}
+.select-menu.active .select-btn {
+    border-radius: 12px 12px 0px 0px;
+    border: 2px solid #073A6E;
+}
+
+.select-menu.active .options {
+    display: block;
+    border-radius: 0px 0px 12px 12px;
+}
+
+.select-menu.active .country-option:last-child {
+    border-radius: 0px 0px 12px 12px;
+}
+
+.fa-chevron-down {
+    transition: all 0.15s ease-out;
+}
+
+.select-menu.active .fa-chevron-down {
+    transform: rotate(-180deg);
+}
+
+.hidden {
+    display: none;
+}
+
+.year-select-menu {
+    max-width: 208px;
+    position: relative;
+    border-radius: 2px;
+}
+
+.year-select-btn {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 48px;
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    padding: 12px 16px;
+    color: #9BA6B8;
+    font-size: 14px;
+    border: 1px solid #d3d3d5;
+    cursor: pointer;
+    transition: all 0.15s ease-out;
+}
+
+.year-select-btn:hover {
+    border-color: #9BA6B8;
+}
+
+.year-options {
+    display: none;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    transform: translateY(100%);
+    background-color: #FFF;
+    border: 2px solid #073A6E;
+    border-top: 0;
+    z-index: 10;
+}
+
+.year-option {
+    height: 46px;
+    display: flex;
+    align-items: center;
+    padding: 12px 16px;
+    cursor: pointer;
+    background-color: #FFF;
+    transition: all 0.15s ease-out;
+}
+
+.year-option:hover {
+    background-color: #F8FAFC;
+}
+
+.year-select-menu.active .year-select-btn {
+    border-radius: 12px 12px 0 0;
+    border: 2px solid #073A6E;
+}
+
+.year-select-menu.active .year-options {
+    display: block;
+    border-radius: 0 0 12px 12px;
+}
+
+.year-select-menu.active .year-option:last-child {
+    border-radius: 0 0 12px 12px;
+}
+
+.year-chevron {
+    transition: all 0.15s ease-out;
+}
+
+.year-select-menu.active .year-chevron {
+    transform: rotate(-180deg);
+}
+
+.year-btn-inner {
+    color: #000;
+}
+
+.fa-calendar {
+    color: #084887;
+}
+.city-select-menu {
+    width: 100%;
+    max-width: 375px; 
+    position: relative;
+    border-radius: 2px;
+}
+
+.city-select-btn {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 48px;
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    padding: 12px 16px;
+    color: #9BA6B8;
+    font-size: 14px;
+    border: 1px solid #d3d3d5;
+    cursor: pointer;
+    transition: all 0.15s ease-out;
+}
+
+.city-select-btn:hover {
+    border-color: #9BA6B8;
+}
+
+.city-select-menu.active .city-select-btn {
+    border-radius: 12px 12px 0 0;
+    border: 2px solid #073A6E; 
+}
+
+.city-options {
+    display: none;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    transform: translateY(100%);
+    background-color: #FFF;
+    border: 2px solid #073A6E;
+    border-top: 0;
+    border-radius: 0 0 12px 12px;
+    z-index: 5;
+}
+
+.city-option {
+    height: 46px;
+    display: flex;
+    align-items: center;
+    padding: 12px 16px;
+    cursor: pointer;
+    background-color: #FFF;
+    transition: all 0.15s ease-out;
+}
+
+.city-option:hover {
+    background-color: #F8FAFC;
+}
+
+.city-select-menu.active .city-options {
+    display: block;
+}
+
+.city-select-menu.active .city-option:last-child {
+    border-radius: 0 0 12px 12px;
+}
+
+.city-chevron {
+    transition: all 0.15s ease-out;
+}
+
+.city-select-menu.active .city-chevron {
+    transform: rotate(-180deg);
+}
+
+.city-btn-inner {
+    color: #9BA6B8;
+}
+
+.city-select-menu.active .city-btn-inner {
+    color: #000;
+}
+
+.view-header-selection {
+    display: block;
+}
+
+.hourly-item i {
+  font-size: 1.4rem;
+  color: #084887;
+}
+
+.hourly-item:first-child i {
+  color: #FFF;
+}
+
+.forecast-icon {
+  font-size: 1.6rem;
+}
+
+
+.empty-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 80px 20px;
+    min-height: 300px;
+    color: #111827; 
+    width: 100%;
+    grid-column: 1 / -1;
+}
+
+.empty-container h2 {
+    font-size: 22px;
+    font-weight: 600;
+    margin-top: 16px;
+}
+
+.empty-container p {
+    font-size: 14px;
+    color: #6b7280; 
+    margin-top: 8px;
+    max-width: 320px;
+}
+
+.empty-icon img {
+    width: 60px;
+    height: 60px;
+    opacity: 0.6;
+}
+
+.btn-empty {
+    margin-top: 20px;
+    background-color: #084683; 
+    color: #fff;
+    border: none;
+    padding: 10px 24px;
+    font-size: 14px;
+    border-radius: 12px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.btn-empty:hover {
+    background-color: #1d4ed8;
+}
+
+.btn-empty i {
+    margin-right: 4px;
+}
+
+
+.plan-card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 10px 15px;
+    margin-bottom: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.plan-card .plan-type {
+    font-size: 12px;
+    color: #555;
+    text-transform: uppercase;
+}
+
+.plan-card h4 {
+    margin: 5px 0;
+    font-size: 16px;
+}
+
+.plan-card .plan-date, .plan-card .plan-venue {
+    font-size: 12px;
+    color: #777;
+}
+
+/* My Plans Section Styles */
+.plan-card {
+    background: white;
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    transition: transform 0.2s;
+}
+
+.plan-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+.plan-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.plan-type {
+    font-size: 12px;
+    font-weight: 600;
+    color: #666;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.plan-type i {
+    margin-right: 6px;
+}
+
+.holiday-plan .plan-type {
+    color: #4A6FFF;
+}
+
+.lw-plan .plan-type {
+    color: #FF6B6B;
+}
+
+.event-plan .plan-type {
+    color: #6BCF7F;
+}
+
+.plan-remove-btn {
+    background: none;
+    border: none;
+    color: #999;
+    cursor: pointer;
+    padding: 4px;
+    border-radius: 4px;
+    transition: all 0.2s;
+}
+
+.plan-remove-btn:hover {
+    background: #f5f5f5;
+    color: #ff4444;
+}
+
+.plan-card h4 {
+    margin: 0 0 8px 0;
+    font-size: 16px;
+    color: #333;
+}
+
+.plan-date, .plan-venue, .plan-details {
+    font-size: 14px;
+    color: #666;
+    margin: 4px 0;
+    display: flex;
+    align-items: center;
+}
+
+.plan-date i, .plan-venue i {
+    margin-right: 8px;
+    width: 16px;
+}
+
+.plan-badge {
+    background: #f0f0f0;
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #555;
+}
